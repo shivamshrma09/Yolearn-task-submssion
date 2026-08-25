@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #000000;
+    --foreground: #f8fafc;
+    --accent-cyan: #00E5CC;
+    --accent-cyan-hover: #00cbb5;
+  }
+
+  body {
+    background-color: #000000;
+    color: var(--foreground);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f2430;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #269485;
+}
+
+/* Gradient backgrounds */
+.bg-gradient-purple-card {
+  background: linear-gradient(135deg, #1e0a2e 0%, #0d0014 100%);
+  border: 1px solid #331550;
+}
+
+.bg-gradient-blue-card {
+  background: linear-gradient(135deg, #0f1a2e 0%, #040810 100%);
+  border: 1px solid #1c2b47;
+}
+
+.bg-dark-card {
+  background-color: #000000;
+  border: 1px solid #191c28;
+}
+
+.glow-cyan {
+  box-shadow: 0 0 12px rgba(38, 148, 133, 0.35);
+}
+
+.text-cyan {
+  color: #00E5CC;
+}
+
+.border-cyan {
+  border-color: #00E5CC;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
